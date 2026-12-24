@@ -1,10 +1,11 @@
 # alishahat.com
 
-A static site: two pages, one stylesheet, no JavaScript and no build step.
+A static site: three pages, one stylesheet, one small script for the gallery and no build step.
 
 - `public/index.html`: home page, `/`
 - `public/starry-night.html`: song page, `/starry-night`
-- `public/img/share-home.jpg` and `share-song.jpg`: link preview images
+- `public/gallery.html`: photo gallery, `/gallery`; photos are in `public/img/gallery`
+- `public/img/share-home.jpg` and `share-starry-night.jpg`: link preview images
 
 ## Deploy
 
@@ -35,7 +36,7 @@ share the link with something new on the end, such as `/starry-night?v=2`.
 
 ## Credits
 
-Source Sans 3 (SIL Open Font License). Flags from flag-icons (MIT).
+Source Sans 3 (SIL Open Font License). Flags from flag-icons (MIT). Christmas tree from Noto Color Emoji (SIL Open Font License).
 
 ## Sharing before the domain is ready
 

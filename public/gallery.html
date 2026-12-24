@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gallery</title>
+<meta name="description" content="Remembering Ali Shahat, 2015–2024 🇬🇧🇪🇬">
+<!-- Keeps the page out of search engines. Delete this line to let Google list it. -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://alishahat.com/gallery">
+<!-- Link previews (WhatsApp, Slack, iMessage). These addresses must stay absolute. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Remembering Ali Shahat">
+<meta property="og:title" content="Gallery">
+<meta property="og:description" content="Remembering Ali Shahat, 2015–2024 🇬🇧🇪🇬">
+<meta property="og:url" content="https://alishahat.com/gallery">
+<meta property="og:image" content="https://alishahat.com/img/share-home.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Black and white portrait of Ali, smiling">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" href="/img/icon.png">
+<link rel="apple-touch-icon" href="/img/icon.png">
+<link rel="preload" href="/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script src="/gallery.js" defer></script>
+</head>
+<body class="song gallery">
+<nav>
+  <a class="home-link" href="/"><svg width="10" height="17" viewBox="0 0 10 17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 1.5l-7 7 7 7"/></svg>Home</a>
+</nav>
+<main>
+  <h1 class="unseen">Gallery</h1>
+</main>
+<!-- To add a photo: save it in public/img/gallery and copy one of the <li> lines. Square photos fit best; others are cropped to a square. -->
+<div class="post">
+  <ul class="slides" tabindex="0" role="region" aria-label="Gallery. Swipe or use the arrow keys.">
+    <li><img src="/img/gallery/school-portrait.jpg" width="1200" height="1200" alt="School portrait of Ali, smiling, in a blue jumper and light blue shirt" fetchpriority="high"></li>
+    <li><img src="/img/gallery/classroom.jpg" width="768" height="768" alt="Ali smiling at his school desk, with his exercise book open" loading="lazy"></li>
+    <li><img src="/img/gallery/glasses.jpg" width="768" height="768" alt="Ali smiling as he tries on glasses at the optician" loading="lazy"></li>
+    <li><img src="/img/gallery/tennis.jpg" width="768" height="768" alt="Ali and his brother smiling beside a tennis court, with a tennis player behind them" loading="lazy"></li>
+    <li><img src="/img/gallery/family.jpg" width="768" height="768" alt="Ali with his mum, dad and brother in a restaurant with a view over the city" loading="lazy"></li>
+    <li><img src="/img/gallery/roller-coaster.jpg" width="768" height="768" alt="Ali in a bright yellow jacket, hugged close by his dad beside a roller coaster" loading="lazy"></li>
+    <li><img src="/img/gallery/restaurant.jpg" width="768" height="768" alt="Ali leaning in for a selfie with his dad" loading="lazy"></li>
+  </ul>
+  <p class="count" aria-live="polite" hidden></p>
+  <button class="arrow prev" type="button" aria-label="Previous photo" hidden><svg width="12" height="20" viewBox="0 0 10 17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 1.5l-7 7 7 7"/></svg></button>
+  <button class="arrow next" type="button" aria-label="Next photo" hidden><svg width="12" height="20" viewBox="0 0 10 17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5l7 7-7 7"/></svg></button>
+</div>
+<div class="dots" aria-hidden="true"></div>
+<p class="life">2015–2024 <span class="flags"><img src="/img/gb.svg" alt="United Kingdom" width="28" height="21"><img src="/img/eg.svg" alt="Egypt" width="28" height="21"></span></p>
+</body>
+</html>
