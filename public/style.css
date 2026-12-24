@@ -39,8 +39,9 @@ h1 { font-weight: 600; letter-spacing: -0.022em; line-height: 1.02; text-wrap: b
 .links { display: flex; flex-wrap: wrap; gap: 0.7rem 1.1rem; }
 .song-link { display: inline-flex; align-items: center; gap: 0.6rem; text-decoration: none; line-height: 1.25; }
 .song-link svg { flex: none; width: 44px; height: 44px; }
-.song-link strong { display: block; font-weight: 600; }
-.song-link span span { color: #555; font-size: 0.9375rem; }
+.song-link strong { display: block; color: #333; font-weight: 400; }
+.song-link:hover circle { fill: #e6e6e6; }
+.song-link span span { color: #6b6b6b; font-size: 0.9375rem; }
 .song-link:hover strong { text-decoration: underline; text-underline-offset: 3px; }
 
 .news { margin-top: 0.7rem; color: #555; font-size: 1rem; text-wrap: balance; }
