@@ -12,15 +12,17 @@ server {
     add_header Referrer-Policy strict-origin-when-cross-origin always;
     add_header Content-Security-Policy "default-src 'self'; frame-src https://w.soundcloud.com; frame-ancestors 'self'" always;
 
-    # Pages are always checked for changes; images and fonts are kept for a day.
-    expires $page_expires;
+    # Nothing is reused without checking with the server first, so changes show straight away.
+    # Pages, styles and scripts are small, so they are always sent in full.
+    # Unchanged photos get a quick "not modified" reply instead of a new download.
+    expires -1;
+    etag off;
+    if_modified_since off;
+
+    location /img/ { etag on; if_modified_since exact; }
+    location /fonts/ { etag on; if_modified_since exact; expires 7d; }
 
     location = /starry-night/ { return 301 /starry-night; }
     location / { try_files $uri $uri.html $uri/index.html =404; }
     error_page 404 /index.html;
-}
-
-map $sent_http_content_type $page_expires {
-    default      1d;
-    ~text/html   epoch;
 }
