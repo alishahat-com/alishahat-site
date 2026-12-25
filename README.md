@@ -36,7 +36,7 @@ share the link with something new on the end, such as `/starry-night?v=2`.
 
 ## Credits
 
-Source Sans 3 (SIL Open Font License). Flags from flag-icons (MIT). Christmas tree from Noto Color Emoji (SIL Open Font License).
+Source Sans 3 and Playfair Display (SIL Open Font License). Flags from flag-icons (MIT). Christmas tree from Noto Color Emoji (SIL Open Font License).
 
 ## Sharing before the domain is ready
 

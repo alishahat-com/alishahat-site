@@ -1,4 +1,10 @@
 @font-face {
+  font-family: "Playfair Display";
+  src: url("/fonts/playfair-display.woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+}
+@font-face {
   font-family: "Source Sans 3";
   src: url("/fonts/source-sans-3.woff2") format("woff2");
   font-weight: 200 900;
@@ -23,7 +29,7 @@ body {
 a { color: inherit; }
 a:focus-visible, iframe:focus-visible { outline: 3px solid #0071e3; outline-offset: 4px; border-radius: 6px; }
 
-h1 { font-weight: 600; letter-spacing: -0.022em; line-height: 1.02; text-wrap: balance; }
+h1 { font-family: "Playfair Display", Georgia, serif; font-weight: 400; letter-spacing: -0.015em; line-height: 1.08; text-wrap: balance; }
 
 .life { display: flex; flex-direction: column; align-items: flex-start; gap: 0.45rem; line-height: 1.2; color: #555; font-size: 1.375rem; }
 .flags { display: inline-flex; gap: 0.4rem; }
@@ -75,7 +81,6 @@ h1 { font-weight: 600; letter-spacing: -0.022em; line-height: 1.02; text-wrap: b
 .player { width: min(100%, 30rem, max(50vh, 24rem)); min-width: min(100%, 19rem); aspect-ratio: 1; margin: 1.5rem 0; }
 .player iframe { display: block; width: 100%; height: 100%; border: 0; border-radius: 10px; background: #dce6f2; }
 .song > audio { width: min(100%, 30rem); margin: 2rem 0; }
-.song .remembering { margin-bottom: 0.35rem; }
 .song .life { margin-bottom: auto; align-items: center; font-size: 1.125rem; }
 
 /* Gallery: one photo at a time, edge to edge on phones */
